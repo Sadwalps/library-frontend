@@ -154,6 +154,18 @@
 }
 
 /* media query */
+@media screen and (max-width:992px) {
+    #nav2 {
+        margin-top: 10px;
+        margin-bottom: 10px;
+    }
+
+    #nav1 {
+        margin-top: 10px;
+        margin-bottom: 10px;
+    }
+}
+
 @media screen and (max-width:768px) {
     .mbut {
         padding: 12px 45px 12px 45px;
@@ -172,6 +184,16 @@
     #nav2 {
         margin-top: 10px;
         margin-bottom: 10px;
+    }
+      #homesubdiv {
+        margin-left: 0px;
+        margin-top: 50px;
+        padding-top: 10px;
+        padding-bottom: 10px;
+        color: white;
+        background-color: rgba(0, 0, 0, 0.4);
+        border-radius: 10px;
+        width: 100%;
     }
 }
 
