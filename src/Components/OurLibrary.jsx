@@ -1,5 +1,5 @@
 import React from 'react'
-
+import heartImg from '../assets/heartImg.png'
 function OurLibrary() {
   return (
         <>
@@ -11,7 +11,7 @@ function OurLibrary() {
         <div className="container-fluid text-center  " style={{ backgroundColor: "rgb(94, 5, 54)" }}>
           <div className="row">
             <div className="col-md-3"></div>
-            <div className="col-md-6 p-0 " id='libdiv'></div>
+            <div className="col-md-6 p-0 " ><img src={heartImg} alt="" className='w-75 py-4' /></div>
             <div className="col-md-3"></div>
           </div>
         </div>
